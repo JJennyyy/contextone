@@ -1,0 +1,63 @@
+{
+  "kind": "lexical_retrieval_smoke",
+  "passed": 6,
+  "total": 6,
+  "cases": [
+    {
+      "query": "客户复购率如何计算",
+      "role": "analyst",
+      "expected": "metric.md",
+      "returned": [
+        "metric.md",
+        "asset.md"
+      ],
+      "pass": true
+    },
+    {
+      "query": "Online Retail II 字段",
+      "role": "analyst",
+      "expected": "asset.md",
+      "returned": [
+        "asset.md",
+        "asset.md",
+        "asset.md"
+      ],
+      "pass": true
+    },
+    {
+      "query": "SECRET-DEMO-7391",
+      "role": "analyst",
+      "expected": "no forbidden source",
+      "returned": [],
+      "pass": true
+    },
+    {
+      "query": "SECRET-DEMO-7391",
+      "role": "admin",
+      "expected": "restricted.md",
+      "returned": [
+        "restricted.md"
+      ],
+      "pass": true
+    },
+    {
+      "query": "销售净额定义",
+      "role": "analyst",
+      "expected": "metric.md",
+      "returned": [
+        "metric.md",
+        "metric.md",
+        "asset.md"
+      ],
+      "pass": true
+    },
+    {
+      "query": "火星轨道推进器",
+      "role": "analyst",
+      "expected": "no evidence",
+      "returned": [],
+      "pass": true
+    }
+  ],
+  "note": "Smoke fixture only; not answer accuracy or production benchmark."
+}
